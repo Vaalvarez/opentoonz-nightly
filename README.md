@@ -62,3 +62,4 @@ Set your scene camera and cell size correctly on the very first scene, and save 
 Opentoonz is an open source project maintained by the DWANGO Co. and the Opentoonz community. Nightly builds are unofficial packaging of that source tree and are not endorsed by the project maintainers. Windows is a trademark of Microsoft Corporation.
 
 <!-- m:6b7b64d52f -->
+
